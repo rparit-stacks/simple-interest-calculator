@@ -1,11 +1,14 @@
 #!/bin/bash
 
-echo "Enter Principal:"
+echo "Enter the principal:"
 read p
-echo "Enter Rate of Interest:"
+
+echo "Enter the rate of interest:"
 read r
-echo "Enter Time:"
+
+echo "Enter the time period:"
 read t
 
-si=$((p*r*t/100))
-echo "Simple Interest = $si"
+s=$((p*r*t/100))
+
+echo "The simple interest is: $s"
